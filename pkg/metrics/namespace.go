@@ -1,7 +1,7 @@
 package metrics
 
 import (
-	"github.com/martin-helmich/prometheus-nginxlog-exporter/pkg/config"
+	"github.com/knm-io-forks/prometheus-nginxlog-exporter/pkg/config"
 	"github.com/prometheus/client_golang/prometheus"
 )
 

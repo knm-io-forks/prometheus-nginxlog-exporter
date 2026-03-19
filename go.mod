@@ -1,4 +1,4 @@
-module github.com/martin-helmich/prometheus-nginxlog-exporter
+module github.com/knm-io-forks/prometheus-nginxlog-exporter
 
 go 1.20
 

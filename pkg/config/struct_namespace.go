@@ -6,7 +6,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/martin-helmich/prometheus-nginxlog-exporter/log"
+	"github.com/knm-io-forks/prometheus-nginxlog-exporter/log"
 )
 
 // NamespaceConfig is a struct describing single metric namespaces
