@@ -73,13 +73,17 @@ func main() {
 	flag.StringVar(&opts.LogFormat, "log-format", "console", "Define log format. Allowed values: console, json")
 	flag.BoolVar(&opts.VerifyConfig, "verify-config", false, "Enable this flag to check config file loads, then exit")
 	flag.BoolVar(&opts.Version, "version", false, "set to print version information")
+	flag.BoolVar(&opts.VersionShort, "version-short", false, "set to print short version information")
 	flag.Parse()
 
 	if opts.Version {
 		fmt.Println(version.Print("prometheus-nginxlog-exporter"))
 		os.Exit(0)
 	}
-
+	if opts.VersionShort {
+		fmt.Println(version.Version)
+		os.Exit(0)
+	}
 	logger, err := log.New(opts.LogLevel, opts.LogFormat)
 	if err != nil {
 		fmt.Println(err)
