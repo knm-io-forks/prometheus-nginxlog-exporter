@@ -40,6 +40,7 @@ import (
 	"github.com/prometheus/client_golang/prometheus"
 	"github.com/prometheus/client_golang/prometheus/promhttp"
 	"github.com/prometheus/common/version"
+	version_collector "github.com/prometheus/client_golang/prometheus/collectors/version"
 )
 
 const maxStaticLabels = 128
@@ -55,7 +56,7 @@ func main() {
 	}
 
 	versionMetrics := prometheus.NewRegistry()
-	versionMetrics.MustRegister(version.NewCollector("prometheus_nginxlog_exporter"))
+	versionMetrics.MustRegister(version_collector.NewCollector("prometheus_nginxlog_exporter"))
 
 	gatherers := prometheus.Gatherers{versionMetrics}
 
