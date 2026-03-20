@@ -1,6 +1,6 @@
 module github.com/knm-io-forks/prometheus-nginxlog-exporter
 
-go 1.20
+go 1.26.1
 
 require (
 	github.com/hashicorp/consul/api v1.26.1
